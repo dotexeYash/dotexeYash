@@ -53,14 +53,6 @@
 
 ##  Featured Projects:
 
-###  EcoQuest
-
-An environmental challenge platform encouraging sustainable actions.
-
-###  KhataAI
-
-A multilingual digital ledger project designed to simplify bookkeeping.
-
 ###  Log Analyzer
 
 A Java-based log analysis and incident detection application.
