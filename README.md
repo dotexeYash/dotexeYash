@@ -1,66 +1,69 @@
-<h1 align="center">Hi 👋, I'm Yash Lowanshi </h1>
+\<h1 align="center">Hi, I'm Yash\</h1>
 
-<h3 align="center">CSE Student | Aspiring Software Developer</h3>
+\<h3 align="center">CSE Student | Aspiring Software Developer\</h3>
 
-<p align="center">
-  Learning, building and exploring the world of technology.
-</p>
+\<p align="center">   Learning, building and exploring the world of technology. \</p>
 
-<p align="center">
-  <img src="./banner.png" width="100%" alt="Yash's Anime Gaming Setup">
-</p>
-
-<br>
+\<p align="center">   \<img src="./banner.png" width="100%" alt="Yash's Anime Gaming Setup"> \</p>
 
 ---
 
-##  About Me:
+## About Me
 
-*  Computer Science Engineering student at SRM AP.
-*  Interested in software development and problem solving.
-*  Learning by building real-world projects.
-*  Always curious about exploring new technologies.
-
----
-
-##  Technologies & Tools:
-
-### Used in Projects:
-
-<p>
-  <img src="https://skillicons.dev/icons?i=java,ts" />
-</p>
-
-### Learning:
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,cpp" />
-</p>
-
-### Planning to Explore:
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,js,python" />
-</p>
-
-### Tools & Platforms:
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github" />
-</p>
+- Computer Science Engineering student at SRM AP.
+- Interested in software development and problem solving.
+- Building projects and exploring new technologies.
+- Constantly learning and improving my skills.
 
 ---
 
-##  Featured Projects:
+## Tech Stack
 
-###  Log Analyzer
+### Languages
 
-A Java-based log analysis and incident detection application.
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,java,js,ts](https://skillicons.dev/icons?i=c,cpp,java,js,ts)" />
+\</p>
+
+### Web Development
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,nodejs](https://skillicons.dev/icons?i=html,css,nodejs)" /> \</p>
+
+### Tools & Platforms
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" /> \</p>
 
 ---
 
-## 🐍 My GitHub Contribution Snake
+## Projects
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/dotexeYash/dotexeYash/output/github-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>
+### Completed
+
+- [**Log Analyzer & Incident Detector**](https://github.com/dotexeYash/Log-Analyzer-Incident-Detector)
+  A Java-based application for log analysis and incident detection.
+
+- [**JSON Health Checker**](https://github.com/dotexeYash/json-health-checker)
+  A tool to validate, format and analyze JSON data.
+
+- [**Bus Tracking Management System**](https://github.com/dotexeYash/Bus-Tracking-Management-System-cpp)
+  A C++ project focused on bus tracking and management.
+
+### In Progress
+
+- **EcoQuest**
+  An environmental-focused project developed as part of an open-source challenge.
+
+- **KhataAI**
+  An AI-focused project currently under development.
+
+---
+
+## 🐍 GitHub Contribution Snake
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/dotexeYash/dotexeYash/output/github-snake-dark.svg](https://raw.githubusercontent.com/dotexeYash/dotexeYash/output/github-snake-dark.svg)" alt="GitHub Contribution Snake" /> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<b>Always learning. Always building.\</b>
+\</p>
