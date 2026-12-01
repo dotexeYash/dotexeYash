@@ -93,5 +93,5 @@ A multilingual digital ledger designed to simplify everyday bookkeeping.
 
 <div align="center">
   <br>
-  <sub>ALWAYS LEARNING. ALWAYS BUILDING.</sub>
+  <sub>ʟᴇss ᴛᴀʟᴋ. ᴍᴏʀᴇ ᴇxᴇᴄᴜᴛɪᴏɴ.</sub>
 </div>
