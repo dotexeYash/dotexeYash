@@ -1,4 +1,4 @@
-\<div align="center">
+<div align="center">
 
 # YASH LOWANSHI
 
@@ -6,11 +6,11 @@
 
 Learning through building, experimenting and solving problems.
 
-\<br>
+<br>
 
-\<img src="./banner.png" width="100%" alt="Anime Gaming Workspace">
+<img src="./banner.png" width="100%" alt="Anime Gaming Workspace">
 
-\</div>
+</div>
 
 ---
 
@@ -29,15 +29,21 @@ Computer Science Engineering student at SRM University-AP.
 
 ### Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=c,cpp,java,js,ts&theme=dark](https://skillicons.dev/icons?i=c,cpp,java,js,ts\&theme=dark)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts&theme=dark" />
+</p>
 
 ### Web Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,nodejs&theme=dark](https://skillicons.dev/icons?i=html,css,nodejs\&theme=dark)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,nodejs&theme=dark" />
+</p>
 
 ### Tools & Platforms
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode&theme=dark](https://skillicons.dev/icons?i=git,github,vscode\&theme=dark)" /> \</p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
+</p>
 
 ---
 
@@ -63,7 +69,7 @@ A tool to validate, format and analyse JSON data.
 
 ---
 
-### In Progress
+## In Progress
 
 ### EcoQuest
 
@@ -81,11 +87,11 @@ A multilingual digital ledger designed to simplify everyday bookkeeping.
 
 ## 🐍 GitHub Contribution Snake
 
-\<div align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/dotexeYash/dotexeYash/output/github-snake-dark.svg](https://raw.githubusercontent.com/dotexeYash/dotexeYash/output/github-snake-dark.svg)" width="100%" alt="GitHub Contribution Snake">
-\</div>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/dotexeYash/dotexeYash/output/github-snake-dark.svg" width="100%" alt="GitHub Contribution Snake">
+</div>
 
-\<div align="center">
-&#x20; \<br>
-&#x20; \<sub>ALWAYS LEARNING. ALWAYS BUILDING.\</sub>
-\</div>
+<div align="center">
+  <br>
+  <sub>ALWAYS LEARNING. ALWAYS BUILDING.</sub>
+</div>
