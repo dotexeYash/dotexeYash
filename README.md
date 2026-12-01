@@ -1,8 +1,8 @@
 <div align="center">
 
-# YASH LOWANSHI
+<h1>Hey, I'm Yash Lowanshi</h1>
 
-### Computer Science Student | Aspiring Software Developer
+<h3>Computer Science Student | Aspiring Software Developer</h3>
 
 Learning through building, experimenting and solving problems.
 
