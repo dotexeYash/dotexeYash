@@ -1,4 +1,4 @@
-<div align="center">
+0<div align="center">
 
 <h1>Hey👋, I'm Yash Lowanshi</h1>
 
@@ -77,7 +77,7 @@ An environmental-focused project developed as part of an open-source challenge.
 
 [View Repository](https://github.com/dotexeYash/ECO-QUEST)
 
-### KhataAI
+### Khata AI
 
 A multilingual digital ledger designed to simplify everyday bookkeeping.
 
