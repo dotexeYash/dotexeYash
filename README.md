@@ -14,7 +14,7 @@ Learning through building, experimenting and solving problems.
 
 ---
 
-## About Me
+## About Me:
 
 Computer Science Engineering student at SRM University-AP.
 
